@@ -21,14 +21,14 @@
 </head>
 <body>
 <h1>Privacy Policy for Ontolabe</h1>
-<p class="updated">Last updated: July 14, 2026</p>
+<p class="updated">Last updated: July 31, 2026</p>
 
-<p>Ontolabe is a field-instrument console. This policy explains what data it uses and, just as importantly, what it does not. The short version: Ontolabe has no accounts, no analytics, no ads, and no server of its own. Nothing about you is collected or stored anywhere but on your device.</p>
+<p>Ontolabe is a field-instrument console. This policy explains what data it uses and, just as importantly, what it does not. The short version: Ontolabe has no accounts, no analytics, no ads, and no server of its own. The only information that ever leaves your device is your approximate location, sent solely to fetch local weather alerts (described below); nothing else about you is collected, stored off your device, or shared.</p>
 
 <h2>Location</h2>
 <p>Ontolabe requests access to your device&rsquo;s location for three instruments:</p>
 <p><strong>Sun / moon</strong> &mdash; sunrise, sunset, and moon phase are computed entirely on your device from your coordinates. Nothing is transmitted.</p>
-<p><strong>ISS</strong> &mdash; the station&rsquo;s public orbital position is fetched from a public feed, and its bearing and distance relative to you are computed on your device. Your location is not sent to that feed.</p>
+<p><strong>ISS</strong> &mdash; the station&rsquo;s public orbital elements are fetched from a public feed (Celestrak), and its position &mdash; along with its bearing and distance relative to you &mdash; is computed on your device. Your location is not sent to that feed.</p>
 <p><strong>Local weather alerts</strong> &mdash; to fetch alerts for your area, Ontolabe includes your approximate coordinates in a request to the U.S. National Weather Service (api.weather.gov), a public government service. This is the only situation in which your location leaves the device. It is sent solely to answer that request; Ontolabe attaches no identifiers to it, and the developer never sees it. The NWS&rsquo;s own handling of requests is described in its <a href="https://www.weather.gov/privacy">privacy policy</a>.</p>
 <p>Ontolabe never stores your location history and never shares your location with the developer, advertisers, or any analytics service.</p>
 
@@ -39,18 +39,19 @@
 <p>The barometer, magnetometer, motion sensors, and GPS feed live readings to the instrument panel. These readings stay on your device, where recent history is kept locally so tiles can show trends. This history never leaves your device and is pruned automatically.</p>
 
 <h2>Network requests</h2>
-<p>Some instruments fetch public data feeds: space-weather indices and alerts (NOAA), earthquake activity (USGS), the ISS&rsquo;s orbital position, weather alerts (NWS, see above), and news headlines (RSS). Except for the NWS weather-alert request described above, these requests contain no location, no sensor readings, and no personal data &mdash; they simply download public information. As with any internet request, the operators of those services can see your IP address.</p>
+<p>Some instruments fetch public data feeds: space-weather indices and alerts (NOAA), earthquake activity (USGS), the ISS&rsquo;s orbital elements, weather alerts (NWS, see above), and news headlines (RSS). Except for the NWS weather-alert request described above, these requests contain no location, no sensor readings, and no personal data &mdash; they simply download public information. As with any internet request, the operators of those services can see your IP address.</p>
+<p>You can also add your own RSS or Atom news feed by URL. When you do, Ontolabe fetches it directly from the address you provide, so that server receives an ordinary web request &mdash; including your IP address &mdash; as with any other feed. Add feeds you trust, and remove them at any time in Settings.</p>
 
 <h2>Notifications</h2>
 <p>Alerts (falling pressure, geomagnetic storms, ISS passes, and so on) are opt-in and generated on your device. Ontolabe uses local notifications only &mdash; there is no push server.</p>
 
 <h2>Data collection</h2>
-<p>Ontolabe does not collect, transmit, sell, or share personal data. It contains no analytics or advertising SDKs and does not track you across apps or websites. There is no account to create and no developer server that receives your data.</p>
+<p>Ontolabe has no user accounts, no analytics or advertising SDKs, and no developer server that receives your data. The only information that ever leaves your device is your approximate location, and only to fetch local weather alerts as described above &mdash; it is never stored, linked to your identity, sold, or shared. Ontolabe does not track you across apps or websites.</p>
 
 <h2>Changes to this policy</h2>
 <p>If a future version of Ontolabe changes how data is handled, this page will be updated and the date above revised before that version ships.</p>
 
 <h2>Contact</h2>
-<p>Questions about this policy can be sent to <a href="mailto:x8chncsq6t@privaterelay.appleid.com">x8chncsq6t@privaterelay.appleid.com</a>.</p>
+<p>Questions about this policy can be sent to <a href="mailto:ontolabe@icloud.com">ontolabe@icloud.com</a>.</p>
 </body>
 </html>
